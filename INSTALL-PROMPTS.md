@@ -13,7 +13,7 @@ https://github.com/thorpjia-cloud/brand-video-workflow
 1. 通过 git clone 或 GitHub 下载获取 main 分支。仓库公开，读取无需 GitHub 登录或 Token。
 2. 读取 README.md，安装 main 分支下 workbuddy/brand-video-workflow 整个目录，保留 SKILL.md、references 和 templates。不要安装 Codex 版或把整个仓库当成一个技能。
 3. 检查当前 WorkBuddy 实际识别的本地技能目录。通常为 macOS 的 ~/.workbuddy/skills/，Windows 的 %USERPROFILE%\.workbuddy\skills\；以当前客户端配置与已有技能位置为准。若存在同名版本，先检查差异，备份到技能扫描目录之外再更新，避免重复副本。
-4. 安装后读回 SKILL.md、references/stage-1-brief.md 和 templates/project-state.md，核对文件完整性；再检查客户端是否已发现并启用该技能。需要新建会话或重载时告诉我，不能把复制成功当作已加载。若当前版本不支持目录安装，请说明具体阻塞，不要自行改成让我手动下载 ZIP。
+4. 安装后读回 SKILL.md、references/stage-1-brief.md 和 templates/project-state.md，核对文件完整性；扫描技能目录内是否仍有相同 name 的副本（包含隐藏备份文件夹），把备份移到扫描目录之外；再实际调用技能，核对返回的 Base directory 指向正式安装目录，且正文包含“逐步引导：每轮的执行边界”。仅核对磁盘版本号不足以证明加载正确。需要新建会话或重载时告诉我，不能把复制成功当作已加载。若当前版本不支持目录安装，请说明具体阻塞，不要自行改成让我手动下载 ZIP。
 5. 报告安装路径、仓库提交版本和加载结果。成功加载后，使用该技能从第一步 Marketing Brief 开始；缺少产品资料时再问我。
 
 保持工作流的字段和信息密度。每次只完成当前一步，展示产出并结束本轮，等我确认或提出修改后再行动。不要一次跑完整个流程，也不要后台提前执行下一步；已有确认持续有效。
