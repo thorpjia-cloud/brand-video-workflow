@@ -6,8 +6,8 @@
 
 | 客户端 | 下载 | 安装方式 |
 | --- | --- | --- |
-| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.3.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
-| Codex | [Codex v1.0.3 ZIP](dist/brand-video-workflow-codex-v1.0.3.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
+| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.4.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
+| Codex | [Codex v1.0.3 ZIP](dist/brand-video-workflow-codex-v1.0.4.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
 
 这是公开仓库，任何人可通过链接读取、下载并按说明安装，无需 GitHub 登录。
 
@@ -25,6 +25,8 @@
 如果现有客户端配置了其他 Skill 位置，使用它实际识别的目录。不要同时在多个搜索目录安装同名副本。Codex CLI / IDE 中通过 `/skills` 查看或用 `$brand-video-workflow` 调用；桌面界面采用当前技能选择器。参见[官方 Skill 指南](https://learn.chatgpt.com/docs/build-skills)。
 
 ## 启动
+
+v1.0.4 将步骤 7 改名为「编写图生视频提示词」：逐镜给出可直接复制到 LibTV 的 Prompt，另列图片、首尾顺序和生成设置。
 
 v1.0.3 修正了自动跑完流程的问题：每一步交付后等待用户回应；“继续”只推进一步，修改意见留在本步。已安装旧版请更新同名目录，并新建会话加载。旧版备份必须放在技能扫描目录之外，隐藏文件夹也可能被加载；实际调用时核对 Base directory，避免同名旧版抢占。
 
@@ -50,7 +52,7 @@ Codex：
 | Marketing Brief & 创意准备 | 1 确认 Brief；2 整理项目素材 |
 | 创意构思 & 脚本撰写 | 3 发散和选择创意；4 撰写脚本 |
 | 分镜 & 视觉风格帧开发 | 5 设计分镜；6 生成分镜画面 |
-| 内容生成与制作 | 7 设计动作；8 生成视频片段；9 匹配字幕、剪辑成片 |
+| 内容生成与制作 | 7 编写图生视频提示词；8 生成视频片段；9 匹配字幕、剪辑成片 |
 | 审片、修改与交付 | 10 回收反馈与修改 |
 
 包含九项 Brief 决策、每案五个创意维度、四列脚本、七列分镜、镜头生成记录、分轨剪辑与返修要求。原案的完整四个创意、脚本和六镜分镜用于校准展开程度；新项目不固定套用 30 秒、9:16、六镜头或历史模型。
