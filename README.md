@@ -2,16 +2,20 @@
 
 基于科颜氏「一罐冬日街区」案例确定的五阶段、十步骤，保留每步的完整字段、信息密度和确认节点。提供独立的 **WorkBuddy 版**与 **Codex 版**，两版共用相同的阶段规范和案例内容。
 
-## 下载与安装
+## 从 GitHub 安装
 
 | 客户端 | 下载 | 安装方式 |
 | --- | --- | --- |
-| WorkBuddy | [WorkBuddy v1.0.1 ZIP](dist/brand-video-workflow-workbuddy-v1.0.1.zip?raw=true) | 技能 → 添加技能 → 上传技能，选择该 ZIP；导入后在“已安装”确认并启用 |
+| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.1.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
 | Codex | [Codex v1.0.1 ZIP](dist/brand-video-workflow-codex-v1.0.1.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
 
-这是私有仓库。在线读取或下载需要有仓库访问权限的 GitHub 登录；也可由仓库成员下载 ZIP 后发给测试者。
+这是公开仓库，任何人可通过链接读取、下载并按说明安装，无需 GitHub 登录。
 
-**WorkBuddy**：官方对话安装仅支持技能市场中的技能，本仓库的自定义包使用“上传技能”导入。在已安装列表确认技能存在且开启，再新建任务调用。不把“AI 已解压 ZIP”当作已被客户端识别。参见[官方安装说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
+**WorkBuddy**：复制 [GitHub 安装提示词](INSTALL-PROMPTS.md#workbuddy直接从-github-安装)，让 AI 直接拉取本仓库，将 `workbuddy/brand-video-workflow/` 安装到当前客户端识别的本地技能目录，并检查加载结果。
+
+通常目录为 macOS 的 `~/.workbuddy/skills/` 或 Windows 的 `%USERPROFILE%\.workbuddy\skills\`，应以实际配置为准。当前 Mac 已存在该目录及多个技能；目标客户端的安装与发现仍需实测。
+
+官方“对话搜索市场安装”是另一种入口；本仓库采用 AI 执行本地文件安装。备用 ZIP 也可通过“添加技能 → 上传技能”导入，见[官方说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
 
 **Codex**：当前官方支持用户级 `.agents/skills` 或项目级 `.agents/skills`。用户级常见位置：
 

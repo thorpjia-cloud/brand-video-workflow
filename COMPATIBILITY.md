@@ -6,7 +6,7 @@ Mac 与 Windows 使用同一客户端对应的包。包内只有 Markdown、YAML
 
 ## 安装
 
-- **WorkBuddy** 下载 `brand-video-workflow-workbuddy-v1.0.1.zip`，进入「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择本地 ZIP，然后在新任务中选用该技能。[WorkBuddy 安装指南](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+- **WorkBuddy**：优先按 [GitHub 安装提示词](INSTALL-PROMPTS.md) 拉取仓库，将 `workbuddy/brand-video-workflow/` 安装到客户端识别的技能目录并检查加载。当前 Mac 的 `~/.workbuddy/skills/` 已存在且含多个技能；Windows 和目标客户端发现机制待实测。ZIP 上传保留为可选方式。
 - **Codex** 解压 `brand-video-workflow-codex-v1.0.1.zip`，将完整的 `brand-video-workflow/` 放入项目根目录的 `.agents/skills/`，用 `$brand-video-workflow` 调用。[Codex Skill 指南](https://learn.chatgpt.com/docs/build-skills)
 
 ## 已检查与待实测
