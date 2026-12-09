@@ -2,12 +2,14 @@
 
 基于科颜氏「一罐冬日街区」案例确定的五阶段、十步骤，保留每步的完整字段、信息密度和确认节点。默认逐步引导：一次只完成当前一步，展示成果后等待用户确认或修改，再进入下一步。提供独立的 **WorkBuddy 版**与 **Codex 版**，两版共用相同的阶段规范和案例内容。
 
+[仓库二维码 PNG](docs/github-repository-qr.png)
+
 ## 从 GitHub 安装
 
 | 客户端 | 下载 | 安装方式 |
 | --- | --- | --- |
-| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.6.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
-| Codex | [Codex v1.0.3 ZIP](dist/brand-video-workflow-codex-v1.0.6.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
+| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.7.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
+| Codex | [Codex v1.0.7 ZIP](dist/brand-video-workflow-codex-v1.0.7.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
 
 这是公开仓库，任何人可通过链接读取、下载并按说明安装，无需 GitHub 登录。
 
@@ -25,6 +27,12 @@
 如果现有客户端配置了其他 Skill 位置，使用它实际识别的目录。不要同时在多个搜索目录安装同名副本。Codex CLI / IDE 中通过 `/skills` 查看或用 `$brand-video-workflow` 调用；桌面界面采用当前技能选择器。参见[官方 Skill 指南](https://learn.chatgpt.com/docs/build-skills)。
 
 ## 启动
+
+v1.0.7 支持步骤 7 同轮交付建议清单、动作方案和视频 Prompt，用户审阅后才生成；仅要求判断时先交清单。
+
+可直接输入：
+
+> 脚本和静态分镜已确认，请先帮我判断哪些片段需要生成视频、哪些可以直接用静图剪辑，并为建议生成视频的片段给出动作方案和可直接复制到 LibTV 的提示词。先给我审阅，暂不生成视频。
 
 v1.0.6 区分关键帧与视频片段：先确认生成清单，只为已选片段写 Prompt。一组首尾帧对应一段视频；静态落版、参考图和已有视频无需另行生成。
 
