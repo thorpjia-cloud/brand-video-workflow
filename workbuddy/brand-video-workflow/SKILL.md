@@ -5,7 +5,7 @@ display_name_en: "Brand Video Workflow"
 description: "按五阶段十步骤逐步引导用户制作品牌视频，每步交付后等待用户确认，保留完整字段与案例信息密度。用于产品种草、营销视频、分镜、图生视频及可编辑剪辑。"
 description_zh: "逐步带用户完成品牌视频：每次只做当前一步，展示成果并等待确认，保留完整字段与真实案例。"
 description_en: "Guide users through brand video production one step per turn. Deliver detailed outputs, wait for user feedback, then advance one step."
-version: "1.0.4"
+version: "1.0.5"
 author: "用户自定义工作流"
 examples_zh:
   - "基于这份产品资料，从 Marketing Brief 开始制作产品种草视频。"
@@ -41,6 +41,7 @@ examples_en:
 1. 先读用户的产品资料、现有产出及确认记录。新项目从步骤 1 开始；已有项目定位到当前未完成或待用户确认的步骤，保留此前确认的版本。
    用户明确前步已确认时直接承接；缺少独立归档文件不等于该步未做，只补足影响当前判断或制作的必要资料。
 2. 只读取下表中当前阶段的规范，以及 科颜氏案例（@references/kiehls-case.md） 的对应步骤。第一次做创意时，另读 四个完整创意示例（@references/creative-examples.md）；写脚本或分镜时读 原脚本与分镜（@references/script-storyboard-examples.md） 的对应部分，校准展开程度。
+   首次执行步骤 7 时，另读 图生视频提示词完整示例（@references/video-prompt-examples.md），校准动作过程、材质变化和结束状态的细节程度。
 3. 用已有信息先完成可审阅的当前步骤。建议标为建议，缺少的事实标出来源缺口；只问会改变方向或阻塞下一步的问题，不让用户先填一整张空表。
 4. 每步交付能直接供下一步使用的正文、表格、提示词或真实文件。不能只给目录、关键词和任务清单，也不能把未执行的生成或剪辑写成完成。
 
