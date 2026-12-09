@@ -1,0 +1,69 @@
+# 品牌视频制作工作流
+
+基于科颜氏「一罐冬日街区」案例确定的五阶段、十步骤，保留每步的完整字段、信息密度和确认节点。提供独立的 **WorkBuddy 版**与 **Codex 版**，两版共用相同的阶段规范和案例内容。
+
+## 下载与安装
+
+| 客户端 | 下载 | 安装方式 |
+| --- | --- | --- |
+| WorkBuddy | [WorkBuddy v1.0.1 ZIP](dist/brand-video-workflow-workbuddy-v1.0.1.zip?raw=true) | 技能 → 添加技能 → 上传技能，选择该 ZIP；导入后在“已安装”确认并启用 |
+| Codex | [Codex v1.0.1 ZIP](dist/brand-video-workflow-codex-v1.0.1.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
+
+这是私有仓库。在线读取或下载需要有仓库访问权限的 GitHub 登录；也可由仓库成员下载 ZIP 后发给测试者。
+
+**WorkBuddy**：官方对话安装仅支持技能市场中的技能，本仓库的自定义包使用“上传技能”导入。在已安装列表确认技能存在且开启，再新建任务调用。不把“AI 已解压 ZIP”当作已被客户端识别。参见[官方安装说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
+
+**Codex**：当前官方支持用户级 `.agents/skills` 或项目级 `.agents/skills`。用户级常见位置：
+
+- macOS：`~/.agents/skills/brand-video-workflow/`
+- Windows：`%USERPROFILE%\.agents\skills\brand-video-workflow\`
+
+如果现有客户端配置了其他 Skill 位置，使用它实际识别的目录。不要同时在多个搜索目录安装同名副本。Codex CLI / IDE 中通过 `/skills` 查看或用 `$brand-video-workflow` 调用；桌面界面采用当前技能选择器。参见[官方 Skill 指南](https://learn.chatgpt.com/docs/build-skills)。
+
+## 启动
+
+WorkBuddy 导入后，在任务中选择“品牌视频制作｜科颜氏工作流”，输入：
+
+```text
+使用品牌视频制作工作流，读取我提供的产品资料，从第一步 Marketing Brief 开始。
+保留每步规定的字段和信息密度；先用已有信息给出建议，需要我选择创意、确认脚本或静帧时再停下。
+```
+
+Codex：
+
+```text
+使用 $brand-video-workflow，基于这份产品资料从第一步开始，按规定的信息密度逐阶段推进。
+```
+
+已有项目可指定从当前步骤接续。完整的可转发指令见 [INSTALL-PROMPTS.md](INSTALL-PROMPTS.md)。
+
+## 包内流程
+
+| 阶段 | 步骤 |
+| --- | --- |
+| Marketing Brief & 创意准备 | 1 确认 Brief；2 整理项目素材 |
+| 创意构思 & 脚本撰写 | 3 发散和选择创意；4 撰写脚本 |
+| 分镜 & 视觉风格帧开发 | 5 设计分镜；6 生成分镜画面 |
+| 内容生成与制作 | 7 设计动作；8 生成视频片段；9 匹配字幕、剪辑成片 |
+| 审片、修改与交付 | 10 回收反馈与修改 |
+
+包含九项 Brief 决策、每案五个创意维度、四列脚本、七列分镜、镜头生成记录、分轨剪辑与返修要求。原案的完整四个创意、脚本和六镜分镜用于校准展开程度；新项目不固定套用 30 秒、9:16、六镜头或历史模型。
+
+## 兼容性
+
+两个 Skill 包均为 UTF-8 文本和相对路径资源，无需运行安装脚本，没有操作系统专用程序。**每个客户端的同一个 ZIP 可用于 Mac 和 Windows**，无需再拆成四个包。
+
+已检查文件名、大小写、资源引用、编码、元数据、ZIP 解压与源文件一致性。真实客户端导入、资源加载和媒体制作工具仍由目标环境验证，详见 [COMPATIBILITY.md](COMPATIBILITY.md)。
+
+LibTV、可灵、即梦、ChatCut、剪映及 cutccc 是可选制作工具；Skill 不自带这些软件、账号、连接器或付费额度。它会按操作者当前可用工具继续，不能操作时给出可执行输入与交接要求。
+
+## 仓库结构
+
+```text
+codex/brand-video-workflow/       Codex 入口、OpenAI 元数据、参考和模板
+workbuddy/brand-video-workflow/   WorkBuddy 入口、参考和模板
+dist/                            两个可导入 ZIP 和 SHA-256
+scripts/validate.py              维护者的包结构校验，不是用户安装依赖
+```
+
+两版的 `references/` 和状态模板内容应保持一致；只区分客户端元数据、引用方式及模板目录。校验可运行 `python scripts/validate.py`，维护环境需 PyYAML。不要直接将整个仓库 ZIP 作为单个 Skill 导入；使用 `dist/` 中对应包。
