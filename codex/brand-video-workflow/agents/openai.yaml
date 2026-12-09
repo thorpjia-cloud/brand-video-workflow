@@ -1,4 +1,4 @@
 interface:
   display_name: "品牌视频制作｜工作流"
-  short_description: "复用五阶段十步骤、完整字段与案例，从产品资料推进到可编辑视频工程"
-  default_prompt: "使用 $brand-video-workflow，基于我提供的产品资料从第一步开始，保留各阶段的信息密度，在需要我选择或确认时停下。"
+  short_description: "按五阶段十步骤逐步引导，每步交付后等待用户确认，保留完整字段与案例"
+  default_prompt: "使用 $brand-video-workflow，逐步带我制作视频：本轮只完成当前一步，展示成果并等我确认后再进入下一步。"
