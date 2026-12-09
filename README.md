@@ -6,8 +6,8 @@
 
 | 客户端 | 下载 | 安装方式 |
 | --- | --- | --- |
-| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.5.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
-| Codex | [Codex v1.0.3 ZIP](dist/brand-video-workflow-codex-v1.0.5.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
+| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.6.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
+| Codex | [Codex v1.0.3 ZIP](dist/brand-video-workflow-codex-v1.0.6.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
 
 这是公开仓库，任何人可通过链接读取、下载并按说明安装，无需 GitHub 登录。
 
@@ -25,6 +25,8 @@
 如果现有客户端配置了其他 Skill 位置，使用它实际识别的目录。不要同时在多个搜索目录安装同名副本。Codex CLI / IDE 中通过 `/skills` 查看或用 `$brand-video-workflow` 调用；桌面界面采用当前技能选择器。参见[官方 Skill 指南](https://learn.chatgpt.com/docs/build-skills)。
 
 ## 启动
+
+v1.0.6 区分关键帧与视频片段：先确认生成清单，只为已选片段写 Prompt。一组首尾帧对应一段视频；静态落版、参考图和已有视频无需另行生成。
 
 v1.0.5 新增手背薄涂乳霜的完整图生视频 Prompt 示例，步骤 7 首次执行时读取，用于校准动作、接触形变、结束状态与保持项的细节程度。
 

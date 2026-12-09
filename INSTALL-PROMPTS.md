@@ -4,7 +4,7 @@
 
 将下面整段发给 WorkBuddy。由它拉取仓库并安装本地技能，无需你先下载 ZIP。
 
-已装旧版时，请拉取 main 更新同一技能目录，确认版本为 1.0.5，再新建会话加载。旧会话可能仍持有旧版指令。
+已装旧版时，请拉取 main 更新同一技能目录，确认版本为 1.0.6，再新建会话加载。旧会话可能仍持有旧版指令。
 
 ```text
 请直接从这个公开 GitHub 仓库安装品牌视频制作技能：
@@ -24,7 +24,7 @@ https://github.com/thorpjia-cloud/brand-video-workflow
 ## Codex
 
 ```text
-请从这个仓库的 codex/brand-video-workflow 安装品牌视频制作 Skill，或解压附件中的 brand-video-workflow-codex-v1.0.5.zip。
+请从这个仓库的 codex/brand-video-workflow 安装品牌视频制作 Skill，或解压附件中的 brand-video-workflow-codex-v1.0.6.zip。
 
 先检查当前客户端的 Skill 目录和是否已有同名版本；保留完整目录结构，按当前版本支持的方式安装，避免重复副本。确认 Skill 已可发现，且能读取 references/stage-1-brief.md。
 

@@ -5,7 +5,7 @@ display_name_en: "Brand Video Workflow"
 description: "按五阶段十步骤逐步引导用户制作品牌视频，每步交付后等待用户确认，保留完整字段与案例信息密度。用于产品种草、营销视频、分镜、图生视频及可编辑剪辑。"
 description_zh: "逐步带用户完成品牌视频：每次只做当前一步，展示成果并等待确认，保留完整字段与真实案例。"
 description_en: "Guide users through brand video production one step per turn. Deliver detailed outputs, wait for user feedback, then advance one step."
-version: "1.0.5"
+version: "1.0.6"
 author: "用户自定义工作流"
 examples_zh:
   - "基于这份产品资料，从 Marketing Brief 开始制作产品种草视频。"
@@ -55,7 +55,7 @@ examples_en:
 | 内容生成与制作 | 7 编写图生视频提示词；8 生成视频片段；9 匹配字幕，剪辑成片 | 阶段四（@references/stage-4-production.md） | 素材达到采用条件，形成可审阅的可编辑工程 |
 | 审片、修改与交付 | 10 回收反馈 & 修改 | 阶段五（@references/stage-5-review.md） | 按反馈定点修订，由约定的人审片、导出或交付 |
 
-步骤 7 的每镜提示词须单独成块，可直接复制到 LibTV 图生视频输入框；所用图片、首尾帧顺序与设置另列，用户确认后再在步骤 8 提交。
+步骤 7 先确认哪些片段需要生成视频，哪些使用静图剪辑或已有视频。仅为选中的视频片段写可直接复制到 LibTV 的 Prompt；一组首尾帧通常对应一条视频 Prompt，不给每张关键帧都写一条。用户已指定片段时直接写该片段，所用图片与设置另列，确认后再在步骤 8 提交。
 
 步骤 1 可同步核对步骤 2 所需事实；步骤 2 再整理完整清单。成片的镜头编号顺序与素材制作依赖顺序分开。五阶段源于本项目采用的 Lemonlight 框架，十步是工作坊与案例的执行拆解。
 
