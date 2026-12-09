@@ -1,4 +1,4 @@
-# 品牌视频制作工作流
+# 品牌视频制作｜工作流
 
 基于科颜氏「一罐冬日街区」案例确定的五阶段、十步骤，保留每步的完整字段、信息密度和确认节点。提供独立的 **WorkBuddy 版**与 **Codex 版**，两版共用相同的阶段规范和案例内容。
 
@@ -6,8 +6,8 @@
 
 | 客户端 | 下载 | 安装方式 |
 | --- | --- | --- |
-| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.1.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
-| Codex | [Codex v1.0.1 ZIP](dist/brand-video-workflow-codex-v1.0.1.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
+| WorkBuddy | [WorkBuddy 源码](workbuddy/brand-video-workflow) · [备用 ZIP](dist/brand-video-workflow-workbuddy-v1.0.2.zip?raw=true) | 将下方安装提示词发给 WorkBuddy，由它拉取仓库并安装完整技能目录 |
+| Codex | [Codex v1.0.2 ZIP](dist/brand-video-workflow-codex-v1.0.2.zip?raw=true) | 解压，把完整的 `brand-video-workflow` 文件夹放入当前客户端识别的 Skill 目录 |
 
 这是公开仓库，任何人可通过链接读取、下载并按说明安装，无需 GitHub 登录。
 
@@ -26,10 +26,10 @@
 
 ## 启动
 
-WorkBuddy 导入后，在任务中选择“品牌视频制作｜科颜氏工作流”，输入：
+WorkBuddy 导入后，在任务中选择“品牌视频制作｜工作流”，输入：
 
 ```text
-使用品牌视频制作工作流，读取我提供的产品资料，从第一步 Marketing Brief 开始。
+使用「品牌视频制作｜工作流」，读取我提供的产品资料，从第一步 Marketing Brief 开始。
 保留每步规定的字段和信息密度；先用已有信息给出建议，需要我选择创意、确认脚本或静帧时再停下。
 ```
 

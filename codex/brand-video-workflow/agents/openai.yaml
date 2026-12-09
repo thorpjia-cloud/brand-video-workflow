@@ -1,4 +1,4 @@
 interface:
-  display_name: "品牌视频制作｜科颜氏工作流"
+  display_name: "品牌视频制作｜工作流"
   short_description: "复用五阶段十步骤、完整字段与案例，从产品资料推进到可编辑视频工程"
   default_prompt: "使用 $brand-video-workflow，基于我提供的产品资料从第一步开始，保留各阶段的信息密度，在需要我选择或确认时停下。"

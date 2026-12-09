@@ -7,11 +7,11 @@ Mac 与 Windows 使用同一客户端对应的包。包内只有 Markdown、YAML
 ## 安装
 
 - **WorkBuddy**：优先按 [GitHub 安装提示词](INSTALL-PROMPTS.md) 拉取仓库，将 `workbuddy/brand-video-workflow/` 安装到客户端识别的技能目录并检查加载。当前 Mac 的 `~/.workbuddy/skills/` 已存在且含多个技能；Windows 和目标客户端发现机制待实测。ZIP 上传保留为可选方式。
-- **Codex** 解压 `brand-video-workflow-codex-v1.0.1.zip`，将完整的 `brand-video-workflow/` 放入项目根目录的 `.agents/skills/`，用 `$brand-video-workflow` 调用。[Codex Skill 指南](https://learn.chatgpt.com/docs/build-skills)
+- **Codex** 解压 `brand-video-workflow-codex-v1.0.2.zip`，将完整的 `brand-video-workflow/` 放入项目根目录的 `.agents/skills/`，用 `$brand-video-workflow` 调用。[Codex Skill 指南](https://learn.chatgpt.com/docs/build-skills)
 
 ## 已检查与待实测
 
-两版的 YAML、UTF-8、相对引用和大小写已通过文件检查。目录与 ZIP 均无 Windows 非法字符、保留名和大小写冲突。两个 ZIP 可完整读取，内容与各自源目录一致，两版的阶段参考资料和模板相同。当前 v1.0.1 下载包已与源文件逐字节比对并完成解压回读。[WorkBuddy 技能格式](https://open.workbuddy.cn/docs/skill)
+两版的 YAML、UTF-8、相对引用和大小写已通过文件检查。目录与 ZIP 均无 Windows 非法字符、保留名和大小写冲突。两个 ZIP 可完整读取，内容与各自源目录一致，两版的阶段参考资料和模板相同。当前 v1.0.2 下载包已与源文件逐字节比对并完成解压回读。[WorkBuddy 技能格式](https://open.workbuddy.cn/docs/skill)
 
 客户端待实测。确认 WorkBuddy 能导入和调用技能、读取阶段参考与模板，并确认 Codex 能发现和调用技能。Windows 上需实际运行一次 WorkBuddy 全流程，检查媒体工具和生成素材，再打开剪辑工程确认轨道可编辑。
 

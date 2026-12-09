@@ -1,11 +1,11 @@
 ---
 name: brand-video-workflow
-display_name: "品牌视频制作｜科颜氏工作流"
+display_name: "品牌视频制作｜工作流"
 display_name_en: "Brand Video Workflow"
 description: "按科颜氏案例的五阶段十步骤制作品牌视频，保留输出字段、信息密度与确认节点。用于产品种草、营销视频、分镜、图生视频及可编辑剪辑。"
 description_zh: "从产品资料到可编辑视频工程，复用五阶段十步骤、完整字段与真实案例。"
 description_en: "Create brand videos through five phases and ten steps, with detailed outputs, approval gates, production records and editable timelines."
-version: "1.0.1"
+version: "1.0.2"
 author: "用户自定义工作流"
 examples_zh:
   - "基于这份产品资料，从 Marketing Brief 开始制作产品种草视频。"
@@ -17,7 +17,7 @@ examples_en:
   - "Continue the existing video project from its next required step."
 ---
 
-# 品牌视频制作工作流
+# 品牌视频制作｜工作流
 
 沿用基于 Lemonlight 整理的五阶段方法，以及科颜氏案例和工作坊确认的十步执行顺序。用户给产品资料后，从当前尚未完成的步骤推进；把本包中的字段用于新项目，避免照搬案例的情节和参数。
 

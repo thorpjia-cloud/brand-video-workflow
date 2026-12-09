@@ -22,7 +22,7 @@ https://github.com/thorpjia-cloud/brand-video-workflow
 ## Codex
 
 ```text
-请从这个仓库的 codex/brand-video-workflow 安装品牌视频制作 Skill，或解压附件中的 brand-video-workflow-codex-v1.0.1.zip。
+请从这个仓库的 codex/brand-video-workflow 安装品牌视频制作 Skill，或解压附件中的 brand-video-workflow-codex-v1.0.2.zip。
 
 先检查当前客户端的 Skill 目录和是否已有同名版本；保留完整目录结构，按当前版本支持的方式安装，避免重复副本。确认 Skill 已可发现，且能读取 references/stage-1-brief.md。
 
